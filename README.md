@@ -6,7 +6,7 @@
 Construo a interface de produtos web de ponta a ponta, do Figma ao deploy, e crio as **ferramentas** que faltam no caminho.<br/>
 Já entreguei produto de assinatura digital, plataforma de conteúdo com IA e portais de viagem. Aberto a vagas remotas.
 
-<a href="https://www.linkedin.com/in/caduolegario/"><img src="https://img.shields.io/badge/LinkedIn-44475a?style=flat-square&logo=linkedin&logoColor=8be9fd" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/caduolegario/"><img src="https://img.shields.io/badge/LinkedIn-44475a?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzhiZTlmZCIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNCAxaDE2YTMgMyAwIDAgMSAzIDN2MTZhMyAzIDAgMCAxLTMgM0g0YTMgMyAwIDAgMS0zLTNWNGEzIDMgMCAwIDEgMy0zek02LjYgNC45YTEuOSAxLjkgMCAxIDAgMCAzLjggMS45IDEuOSAwIDAgMCAwLTMuOHpNNSAxMGgzLjJ2OUg1ek0xMC4yIDEwaDN2MS4zYy41LS45IDEuNi0xLjYgMy4xLTEuNiAzIDAgMy43IDIgMy43IDQuNVYxOWgtMy4ydi00LjRjMC0xLjEtLjEtMi4zLTEuNS0yLjNzLTEuNyAxLjEtMS43IDIuM1YxOWgtMy40eiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>
 <a href="mailto:cadusilva.sacra@gmail.com"><img src="https://img.shields.io/badge/Email-44475a?style=flat-square&logo=gmail&logoColor=ff5555" alt="Email" /></a>
 <a href="https://cadu-olegario-space.vercel.app"><img src="https://img.shields.io/badge/Portfólio-44475a?style=flat-square&logo=vercel&logoColor=f8f8f2" alt="Portfólio" /></a>
 <img src="https://komarev.com/ghpvc/?username=CaduOlegario&style=flat-square&color=6272a4&label=visitas" alt="Visitas ao perfil" />
