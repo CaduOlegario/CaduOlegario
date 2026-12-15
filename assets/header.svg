@@ -4,7 +4,7 @@
 <g font-family="SFMono-Regular,Menlo,Consolas,monospace">
 <text x="48" y="54" font-size="20" fill="#bd93f9">$ whoami</text>
 <text x="46" y="118" font-size="56" font-weight="700" fill="#f8f8f2" font-family="Segoe UI,Helvetica,Arial,sans-serif">Cadu <tspan fill="#bd93f9">Olegário</tspan></text>
-<text x="48" y="160" font-size="22" fill="#9ea8c7"><tspan fill="#f8f8f2">front-end engineer</tspan> · React · Next.js · TypeScript</text>
+<text x="48" y="160" font-size="22" fill="#9ea8c7"><tspan fill="#f8f8f2">Front-end Engineer</tspan> · React · Next.js · TypeScript</text>
 <rect x="48" y="188" width="430" height="40" rx="20" fill="#343746" stroke="#44475a"/>
 <circle cx="72" cy="208" r="6" fill="#50fa7b"/>
 <text x="90" y="214" font-size="17" fill="#f8f8f2">6+ anos → IA e automação</text>
